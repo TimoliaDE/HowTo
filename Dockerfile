@@ -6,7 +6,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 # renovate: datasource=npm depName=pnpm versioning=npm
-RUN npm install -g pnpm@12.26.0
+RUN npm install -g pnpm@12.30.1
 
 COPY pnpm-lock.yaml pnpm-workspace.yaml package.json ./
 COPY apps/docs/package.json ./apps/docs/package.json
